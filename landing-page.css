@@ -1,0 +1,22 @@
+.icon{
+height: 50px;
+width: 50px;
+}
+body{
+    margin-top: 0;
+}
+.navbar1{
+    display:flex;
+    gap: 20px;
+  
+}
+.navbar2{
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    padding: 10px;
+    width: 100%;
+}
+.slider{
+    width: 100%;
+}
